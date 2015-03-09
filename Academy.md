@@ -1,6 +1,6 @@
-# Welcome to the Hemsideprojekt-2 
+#### Welcome to the Hemsideprojekt-2 
 
-Holy School of Honor and Fellowship 
+#Holy School of Honor and Fellowship 
 
 ## Personas #1
 
